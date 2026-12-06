@@ -14,7 +14,7 @@
 
 ## About This Repository
 
-This repository contains all Software Quality Engineering labs from Lab-01 to Lab-08.
+This repository contains all Software Quality Engineering labs from Lab-01 to Lab-07.
 
 ## List of Completed Labs
 
@@ -25,4 +25,3 @@ This repository contains all Software Quality Engineering labs from Lab-01 to La
 - Lab-05
 - Lab-06
 - Lab-07
-- Lab-08
