@@ -1,6 +1,20 @@
-NAME:-Areeba Irfan
-STUDENT ID:-BSE-24F-620
-COURSE NAME:_Software-Quality-Engineering-Labs
-SECTION:- SE5B
+# Software Quality Engineering Labs
 
-All Software Quality Engineering Labs from Lab 01 to Lab 07
+**Course Name:** Software Quality Engineering
+**Student Name:** Areeba Irfan
+**Registration Number:** BSE-24F-620
+**Semester and Section:** SE5B
+**Lab Instructor:** Hassan Raza
+
+## About This Repository
+This repository contains all Software Quality Engineering labs from Lab-01 to Lab-08.
+
+## List of Completed Labs
+- Lab-01
+- Lab-02
+- Lab-03
+- Lab-04
+- Lab-05
+- Lab-06
+- Lab-07
+- Lab-08
